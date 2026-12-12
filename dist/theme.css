@@ -191,8 +191,8 @@ body.game-fullscreen { overflow: hidden; overscroll-behavior: none; }
 .footer-contact:hover, .footer-contact:focus-visible { color: var(--ink); text-decoration: underline; text-underline-offset: .25em; }
 @media (max-width: 700px) {
   .arcade { margin-top: 18px; }
-  .brand-mark { width: 36px; height: 36px; }
-  .site-header { gap: 12px; }
+  .brand-mark { width: 24px; height: 24px; }
+  .site-header { height: 52px; gap: 12px; }
   .header-actions { gap: 12px; }
   #sound-label { display: none; }
   #sound-toggle { min-width: 24px; justify-content: center; }
